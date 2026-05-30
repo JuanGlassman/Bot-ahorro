@@ -1,4 +1,5 @@
+.env
 .venv/
 credenciales.json
 __pycache__/
-.env/
+*.pyc
